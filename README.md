@@ -69,7 +69,8 @@ You: Priya Sharma
 Assistant: Thanks, Priya. Your dermatology appointment request for tomorrow evening
 has been received — you'll be notified once the clinic confirms it with the doctor.
 ```
-
+## Demo
+![Demo conversation](demo-screenshot.png)
 
 ## Notes
 This is a portfolio project — appointment requests are simulated (returned as structured data) rather than written to a real booking system or database.
