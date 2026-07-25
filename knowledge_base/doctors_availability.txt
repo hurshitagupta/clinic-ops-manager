@@ -1,0 +1,13 @@
+Doctors Availability Knowledge Base
+
+General Physician is available Monday to Saturday from 9:00 AM to 1:00 PM.
+
+Dermatologist is available Monday, Wednesday, and Friday from 4:00 PM to 7:00 PM.
+
+Dentist is available Tuesday, Thursday, and Saturday from 10:00 AM to 2:00 PM.
+
+Cardiologist is available Monday and Thursday from 5:00 PM to 7:00 PM.
+
+Pediatrician is available Wednesday and Saturday from 11:00 AM to 3:00 PM.
+
+If a doctor is not available on the requested day, patients can choose another available day or request a callback from reception.

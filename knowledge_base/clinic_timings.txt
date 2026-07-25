@@ -1,0 +1,15 @@
+Clinic Timings Knowledge Base
+
+The clinic is open from Monday to Saturday.
+
+Regular clinic hours are 9:00 AM to 7:00 PM.
+
+The clinic is closed on Sundays.
+
+Morning consultation slots are available from 9:00 AM to 1:00 PM.
+
+Evening consultation slots are available from 4:00 PM to 7:00 PM.
+
+Emergency walk-in support is not available in this clinic.
+
+Patients are advised to book appointments before visiting to avoid waiting.

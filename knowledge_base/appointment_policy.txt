@@ -1,0 +1,13 @@
+Appointment Policy Knowledge Base
+
+Patients should book an appointment before visiting the clinic.
+
+To create an appointment request, the clinic needs patient name, phone number, health concern, preferred doctor or department, preferred date, and preferred time.
+
+An appointment request is not a confirmed appointment until the clinic confirms doctor availability.
+
+Patients receive confirmation after the receptionist checks the doctor schedule.
+
+Patients should arrive 10 minutes before the appointment time.
+
+If the patient is late by more than 20 minutes, the appointment may be moved to the next available slot.

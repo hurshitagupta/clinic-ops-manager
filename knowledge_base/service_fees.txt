@@ -1,0 +1,17 @@
+Clinic Services and Fees Knowledge Base
+
+General consultation fee is Rs 500.
+
+Dermatology consultation fee is Rs 700.
+
+Dental consultation fee is Rs 600.
+
+Cardiology consultation fee is Rs 1000.
+
+Pediatric consultation fee is Rs 650.
+
+Basic health checkup package costs Rs 1200.
+
+Follow-up consultation within 7 days for the same issue is charged at Rs 300.
+
+Fees may vary if additional tests, procedures, or medicines are required.
